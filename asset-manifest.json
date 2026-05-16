@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/home-service-bd-react/static/css/main.903e5244.css",
+    "main.js": "/home-service-bd-react/static/js/main.dfb1fec5.js",
+    "index.html": "/home-service-bd-react/index.html",
+    "main.903e5244.css.map": "/home-service-bd-react/static/css/main.903e5244.css.map",
+    "main.dfb1fec5.js.map": "/home-service-bd-react/static/js/main.dfb1fec5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.903e5244.css",
+    "static/js/main.dfb1fec5.js"
+  ]
+}
